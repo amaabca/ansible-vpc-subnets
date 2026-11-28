@@ -1,3 +1,4 @@
 ansible>=2.2,<=3.0
 boto>=2.36,<=3.0
 ansible-lint
+cryptography>=49.0.0 # not directly required, pinned by Snyk to avoid a vulnerability
