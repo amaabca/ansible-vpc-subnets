@@ -1,3 +1,5 @@
 ansible>=2.2,<=3.0
 boto>=2.36,<=3.0
 ansible-lint
+bracex>=3.0 # not directly required, pinned by Snyk to avoid a vulnerability
+wcmatch>=13.0 # not directly required, pinned by Snyk to avoid a vulnerability
